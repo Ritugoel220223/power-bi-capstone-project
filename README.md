@@ -1,29 +1,23 @@
-📊 Power BI Capstone Project
+Power BI Capstone Project
 
 Project Overview
 
 This repository contains my Power BI capstone project, developed as part of my Data Analytics learning journey.
 
-The project demonstrates practical experience in working with Power BI and presenting data through interactive visualizations.
+Project File
 
-🛠️ Tools Used
+- "CAPSTONE_PROJECT2.pbix" – Power BI dashboard project file.
+
+Tools & Skills
 
 - Microsoft Power BI
-- Data Visualization
 - Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Intelligence
 
-📁 Project File
+About Me
 
-- "CAPSTONE_PROJECT2.pbix" – Power BI project file
+I am an MSc Biotechnology graduate transitioning into Data Analytics, with an interest in transforming data into meaningful insights.
 
-🎯 Project Objective
-
-To explore data and develop a visual reporting solution that helps users understand information through dashboards.
-
-👩‍💻 Author
-
-Ritu Goel
-
-Biotechnology Professional | Data Analytics | Research & Development
-
-Location: Pune, Maharashtra, India
+GitHub: https://github.com/ritugoel220223
